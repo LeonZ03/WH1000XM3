@@ -1,27 +1,29 @@
-# WH1000XM3
+# WH-1000XM3
 # 说明
 
-本仓库用于Sonny wh1000xm3固件刷写 ，注意到网上的教程及相关文件不够详尽，故这里汇总一份极其详尽的
+本仓库用于Sony WH-1000XM3固件刷写 ，注意到网上的教程及相关文件不够详尽，故这里汇总一份极其详尽的教程
 
 固件来源：[lzghzr/MDR_Proxy: 索尼无线耳机更新程序 SoundConnect 本地代理工具](https://github.com/lzghzr/MDR_Proxy)
 
 原教程：[Sony WH-1000XM3 固件降级教程_蓝牙耳机_什么值得买](https://post.smzdm.com/p/a997pdz5/)
 
-**警告：刷机有风险，后果需自付！**
+**警告：刷机有风险，后果需自负！**
 
 # 原理
 
-通过windows+局域网模拟一个sony[服务器](https://www.smzdm.com/fenlei/fuwuqi/)，劫持app发送的请求进行“更新",这样我们就可以刷自己的固件了
+通过Windows+局域网模拟一个sony[服务器](https://www.smzdm.com/fenlei/fuwuqi/)，劫持app发送的请求进行“更新”，这样我们就可以刷自己的固件了
 
 # 准备材料
 
 ## 需要的设备
 
-1台安卓手机，1台windows电脑
+1台安卓手机，1台Windows电脑
 
 ## 下载所需文件
 
+https://github.com/LeonZ03/WH1000XM3/releases/download/v1/com.sony.songpal.mdr_5.0.0-50000_minAPI21.armeabi.armeabi-v7a.nodpi._apkmirror.com.zip
 
+压缩包包含windows模拟软件+老版本索尼apk
 
 # 步骤
 
@@ -57,9 +59,9 @@
 
 ![image-20261206234818247](README.assets/image-20261206234818247.png)
 
-记下这串ipv4地址
+记下这串IPv4地址
 
-### 5.2 手机wifi设置
+### 5.2 手机Wi-Fi设置
 
 ![image-20261206235156936](README.assets/image-20261206235156936.png)
 
@@ -67,7 +69,7 @@
 
 ![Sony WH-1000XM3 固件降级教程](https://qnam.smzdm.com/201907/17/5d2e84bc369317522.png_e1080.jpg)
 
-此时windows上显示已捕捉到请求，说明我们已经成功伪装了sony更新服务器
+此时Windows上显示已捕捉到请求，说明我们已经成功伪装了sony更新服务器
 
 打开客户端，应当弹出更新提示
 
