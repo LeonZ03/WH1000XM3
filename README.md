@@ -11,7 +11,7 @@
 
 # 原理
 
-通过Windows+局域网模拟一个sony[服务器](https://www.smzdm.com/fenlei/fuwuqi/)，劫持app发送的请求进行“更新”，这样我们就可以刷自己的固件了
+通过Windows+局域网模拟一个sony服务器，劫持app发送的请求进行“更新”，这样我们就可以刷自己的固件了
 
 # 准备材料
 
